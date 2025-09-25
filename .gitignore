@@ -1,0 +1,91 @@
+# Arquivos de build do .NET
+**/bin/
+**/obj/
+**/publish/
+*.pdb
+*.dll
+*.exe
+*.cache
+
+# Arquivos de sessão e estado
+*.user
+*.suo
+*_i.c
+*_p.c
+*.ncb
+*.sdf
+*.opensdf
+*.cachefile
+
+# Arquivos de log
+*.log
+**/logs/
+**/Logs/
+*.etl
+*.trx
+
+# Arquivos HTTP/serviços
+*.http
+*.rest
+**/http/
+**/rest/
+
+# Configurações do VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Arquivos do Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Arquivos de usuário específicos
+*.userosscache
+*.sln.ide
+
+# Arquivos de pacotes NuGet
+**/packages/
+*.nupkg
+.nuget/
+nuget.exe
+
+# Arquivos temporários
+_ReSharper.*
+*.tmp
+*.temp
+
+# Arquivos de backup
+*.backup
+*.bak
+
+# Arquivos específicos do projeto
+*.db
+*.mdf
+*.ldf
+
+# Diretórios específicos do seu projeto
+Flowa_Base/OrderAccumulator/bin/
+Flowa_Base/OrderAccumulator/obj/
+Flowa_Base/OrderGenerator/bin/
+Flowa_Base/OrderGenerator/obj/
+
+# Arquivos de configuração local (não versionar informações sensíveis)
+appsettings.Development.json
+appsettings.Local.json
+*.config.local
+
+# Arquivos do Rider (caso use)
+.idea/
+
+# Arquivos do Azure Functions
+azure-functions-core-tools/
+
+# Diretórios específicos do Flowa_Base
+Flowa_Base/OrderAccumulator/logs/
+Flowa_Base/OrderGenerator/logs/
+Flowa_Base/*/bin/
+Flowa_Base/*/obj/
+.fake
